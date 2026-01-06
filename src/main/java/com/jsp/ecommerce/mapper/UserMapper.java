@@ -1,5 +1,5 @@
 package com.jsp.ecommerce.mapper;
 
-public class UserMapper {
+public interface UserMapper {
 
 }
